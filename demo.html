@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="./style.css" />
+    <!-- Style internal -->
+    <style>
+      * {
+        padding: 0;
+        margin: 0;
+        box-sizing: border-box;
+        font-family: Arial, Helvetica, sans-serif;
+      }
+
+      div {
+        color: blue;
+      }
+
+      #div-1 {
+        color: red;
+      }
+
+      #div-2 {
+        color: blueviolet;
+      }
+
+      .box {
+        border-width: 2px;
+        border-color: gray;
+        border-style: dotted;
+        /* border: 2px dotted gray; */
+        margin: 10px;
+        padding: 20px;
+      }
+
+      .box-title {
+        text-align: center;
+        line-height: 40px;
+      }
+    </style>
+  </head>
+  <body>
+    <!-- Style inline -->
+    <h1
+      style="
+        color: white;
+        background-color: blue;
+        font-size: 24px;
+        font-weight: bold;
+      "
+    >
+      Welcome to Rikkei Education.
+    </h1>
+
+    <div id="div-1">Demo về Style internal</div>
+    <div id="div-2">Demo về Style internal 1</div>
+    <div class="box">
+      <h1 class="box-title">Box</h1>
+    </div>
+
+    <h2 class="demo-external">Demo CSS External</h2>
+  </body>
+</html>
